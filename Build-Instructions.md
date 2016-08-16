@@ -4,7 +4,7 @@ SequenceTools project is tested to build on Java 6 and above. It uses gradle as 
 
 [Git Client] (http://git-scm.com/)
 
-[java 1.6 or higher] (http://www.oracle.com/us/technologies/java/index.html)
+[Java 1.6 or higher] (http://www.oracle.com/us/technologies/java/index.html)
 
 [Gradle](https://docs.gradle.org/current/userguide/installation.html)
 
