@@ -34,7 +34,7 @@ SequenceTools project is tested to build on Java 6 and above. It uses gradle as 
 
 `java -jar embl-api-validator-<version>.jar -r <File Name>`
 
-### Use '-help' to get more options to execute validator
+ Use '-help' to get more options to execute validator
 
 `java -jar embl-api-validator-<version>.jar -help`
 
