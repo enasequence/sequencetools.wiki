@@ -10,7 +10,7 @@ SequenceTools project is tested to build on Java 6 and above. It uses gradle as 
 
 # Instructions :
 
-### Check out the project using a normal Git clone command:
+### Check out the project using a normal Git clone command :
 
 `git clone https://github.com/enasequence/sequencetools.git`
 
