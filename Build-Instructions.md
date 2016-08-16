@@ -20,7 +20,7 @@ SequenceTools project is tested to build on Java 6 and above. It uses gradle as 
 
 `gradlew build`
 
-### After build successful, Jar files should be located at :
+ After build successful, Jar files should be located at :
 
 `sequencetools\embl-api-ff\build\libs`
 
