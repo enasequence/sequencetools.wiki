@@ -18,7 +18,7 @@ SequenceTools project is tested to build on Java 6 and above. It uses gradle as 
 
 `cd sequencetools`
 
-`gradlew build`
+`gradle build`
 
  After build successful, Jar files should be located at :
 
